@@ -1,0 +1,12 @@
+﻿input_source,package_reference,robot_id,planning_status,validation_status,final_mission_status,delivered,ticks,energy_consumed,waiting_steps,reservation_conflict_ticks,collision_count,deadlock_detections,deadlock_resolutions,charging_events,error,execution_mode
+project_database_snapshot,PKG-42-004,836fa675-7985-4fa5-b07b-00d6c686a4e9,READY,VALID,DELIVERED,True,17,14.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-005,24ba9883-f82b-455d-ba2d-4a92d8d65974,READY,VALID,DELIVERED,True,13,10.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-007,24ba9883-f82b-455d-ba2d-4a92d8d65974,READY,VALID,DELIVERED,True,19,16.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-008,24ba9883-f82b-455d-ba2d-4a92d8d65974,READY,VALID,DELIVERED,True,15,12.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-009,24ba9883-f82b-455d-ba2d-4a92d8d65974,READY,VALID,DELIVERED,True,36,31.0,0,0,0,0,0,2,,live_project_test_mode
+project_database_snapshot,PKG-42-010,836fa675-7985-4fa5-b07b-00d6c686a4e9,READY,VALID,DELIVERED,True,26,23.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-011,24ba9883-f82b-455d-ba2d-4a92d8d65974,READY,VALID,DELIVERED,True,15,12.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-012,24ba9883-f82b-455d-ba2d-4a92d8d65974,READY,VALID,DELIVERED,True,15,12.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-013,,NO_FEASIBLE_ROBOT,,,False,0,0.0,0,0,0,0,0,0,No feasible available robot in the authoritative project state,live_project_test_mode
+project_database_snapshot,PKG-42-015,24ba9883-f82b-455d-ba2d-4a92d8d65974,READY,VALID,DELIVERED,True,17,14.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-016,836fa675-7985-4fa5-b07b-00d6c686a4e9,READY,VALID,DELIVERED,True,20,17.0,0,0,0,0,0,0,,live_project_test_mode

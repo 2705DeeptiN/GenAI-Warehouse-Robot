@@ -1,0 +1,1135 @@
+{
+  "experiment": "live_project_data_evaluation",
+  "timestamp_utc": "2026-11-18T10:28:29.822768+00:00",
+  "execution_mode": "live_project_test_mode",
+  "source_database": "D:\\AISHWARYA_PJ -1MS23CS017\\sem07\\gen ai\\genai_proj_final\\gen-ai-robot-project-20261103-231219\\genai_robot_project_final_v11\\warehouse.db",
+  "snapshot_database": "D:\\AISHWARYA_PJ -1MS23CS017\\sem07\\gen ai\\genai_proj_final\\gen-ai-robot-project-20261103-231219\\genai_robot_project_final_v11\\evaluation\\results\\live-20261118-155757\\live-project\\project_database_snapshot.sqlite3",
+  "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+  "warehouse_name": "w1",
+  "environment": {
+    "timestamp_utc": "2026-11-18T10:28:29.838953+00:00",
+    "python_version": "3.13.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "planner_mode": "test",
+    "configured_model": "gpt-4o",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "dependencies": {
+      "fastapi": "0.134.0",
+      "pydantic": "2.12.5",
+      "sqlalchemy": "2.0.45",
+      "openai": "2.24.0",
+      "numpy": "2.2.5",
+      "faiss-cpu": null,
+      "sentence-transformers": null
+    }
+  },
+  "source_state": {
+    "warehouse_count": 1,
+    "warehouse_state_version": 155,
+    "width": 12,
+    "height": 8,
+    "robot_count": 3,
+    "package_count": 16,
+    "ready_package_count": 14,
+    "charging_station_count": 3,
+    "blocked_cell_count": 17,
+    "restricted_cell_count": 0,
+    "policy_count_before_default_bootstrap": 6,
+    "policy_count_after_default_bootstrap": 6
+  },
+  "metrics": {
+    "sample_count": 14,
+    "plan_ready_rate": 0.8571428571428571,
+    "constraint_valid_rate": 0.8571428571428571,
+    "mission_delivery_success_rate": {
+      "sample_count": 14,
+      "success_count": 11,
+      "failure_count": 3,
+      "success_rate": 0.7857142857142857,
+      "success_rate_ci_95_low": 0.5241027622679172,
+      "success_rate_ci_95_high": 0.9242875166308363
+    },
+    "planning_failure_count": 2,
+    "execution_failure_count": 2,
+    "api_request_count": 0,
+    "api_failure_count": 0,
+    "planning_latency_ms": {
+      "sample_count": 12,
+      "mean": 87.53350833334632,
+      "standard_deviation": 49.93892424006158,
+      "ci_95_low": 59.27790200736723,
+      "ci_95_high": 115.7891146593254
+    },
+    "ticks": {
+      "sample_count": 14,
+      "mean": 38.285714285714285,
+      "standard_deviation": 75.97512606254615,
+      "ci_95_low": -1.512490544306722,
+      "ci_95_high": 78.08391911573528
+    },
+    "energy_consumed": {
+      "sample_count": 14,
+      "mean": 14.857142857142858,
+      "standard_deviation": 9.1555543701174,
+      "ci_95_low": 10.061170187688429,
+      "ci_95_high": 19.653115526597286
+    },
+    "waiting_steps": 0,
+    "reservation_conflict_ticks": 0,
+    "collision_count": 0,
+    "deadlock_detections": 0,
+    "deadlock_resolutions": 0
+  },
+  "records": [
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 155,
+      "package_id": "a36c3ffe-3e18-4bf5-98de-93c638f3d052",
+      "package_reference": "PKG-42-001",
+      "package_weight": 1.0,
+      "pickup_location": {
+        "x": 4,
+        "y": 3
+      },
+      "authoritative_destination": {
+        "x": 3,
+        "y": 7
+      },
+      "instruction": "Deliver package PKG-42-001 to (3, 7)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 13.0,
+          "delivery_distance": 7.0,
+          "estimated_time": 20.0,
+          "estimated_energy": 20.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        },
+        {
+          "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+          "strategy": "",
+          "pickup_distance": 4.0,
+          "delivery_distance": 7.0,
+          "estimated_time": 11.0,
+          "estimated_energy": 11.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "07e7e9c8-5954-4993-82c5-1351b80bed29",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 237.6908999999614,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 14,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 11,
+      "energy_consumed": 11.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "a36c3ffe-3e18-4bf5-98de-93c638f3d052",
+        "package_reference": "PKG-42-001",
+        "destination": {
+          "x": 3,
+          "y": 7
+        },
+        "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 171,
+      "package_id": "b1930f83-492a-4703-98aa-baa63ff72736",
+      "package_reference": "PKG-42-002",
+      "package_weight": 1.5,
+      "pickup_location": {
+        "x": 3,
+        "y": 4
+      },
+      "authoritative_destination": {
+        "x": 2,
+        "y": 1
+      },
+      "instruction": "Deliver package PKG-42-002 to (2, 1)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 11.0,
+          "delivery_distance": 4.0,
+          "estimated_time": 15.0,
+          "estimated_energy": 15.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        },
+        {
+          "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+          "strategy": "",
+          "pickup_distance": 5.0,
+          "delivery_distance": 4.0,
+          "estimated_time": 9.0,
+          "estimated_energy": 9.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "4114fd12-41b1-476e-b10f-d4c4e3d7ab66",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 47.86230000036085,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 12,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 9,
+      "energy_consumed": 9.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "b1930f83-492a-4703-98aa-baa63ff72736",
+        "package_reference": "PKG-42-002",
+        "destination": {
+          "x": 2,
+          "y": 1
+        },
+        "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 185,
+      "package_id": "92b7340c-4fc9-4580-8a80-ab83fc8f60f1",
+      "package_reference": "PKG-42-003",
+      "package_weight": 2.0,
+      "pickup_location": {
+        "x": 1,
+        "y": 5
+      },
+      "authoritative_destination": {
+        "x": 10,
+        "y": 6
+      },
+      "instruction": "Deliver package PKG-42-003 to (10, 6)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 12.0,
+          "delivery_distance": 10.0,
+          "estimated_time": 22.0,
+          "estimated_energy": 22.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        },
+        {
+          "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+          "strategy": "",
+          "pickup_distance": 5.0,
+          "delivery_distance": 10.0,
+          "estimated_time": 15.0,
+          "estimated_energy": 15.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "bdfdca9d-2166-496a-bd45-d662260b7465",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 72.2752000001492,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 18,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 15,
+      "energy_consumed": 15.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "92b7340c-4fc9-4580-8a80-ab83fc8f60f1",
+        "package_reference": "PKG-42-003",
+        "destination": {
+          "x": 10,
+          "y": 6
+        },
+        "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 205,
+      "package_id": "56b9d899-c7f6-47ee-a27b-0c077736ef68",
+      "package_reference": "PKG-42-004",
+      "package_weight": 2.5,
+      "pickup_location": {
+        "x": 8,
+        "y": 5
+      },
+      "authoritative_destination": {
+        "x": 1,
+        "y": 3
+      },
+      "instruction": "Deliver package PKG-42-004 to (1, 3)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 7.0,
+          "delivery_distance": 9.0,
+          "estimated_time": 16.0,
+          "estimated_energy": 16.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        },
+        {
+          "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+          "strategy": "",
+          "pickup_distance": 3.0,
+          "delivery_distance": 9.0,
+          "estimated_time": 12.0,
+          "estimated_energy": 12.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "d7fc7b59-baee-48eb-962c-45d161e0b589",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 65.34329999976762,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 15,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 12,
+      "energy_consumed": 12.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "56b9d899-c7f6-47ee-a27b-0c077736ef68",
+        "package_reference": "PKG-42-004",
+        "destination": {
+          "x": 1,
+          "y": 3
+        },
+        "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 222,
+      "package_id": "bc739cbb-5e70-4535-ae73-9e56b205ff26",
+      "package_reference": "PKG-42-006",
+      "package_weight": 1.5,
+      "pickup_location": {
+        "x": 0,
+        "y": 4
+      },
+      "authoritative_destination": {
+        "x": 11,
+        "y": 5
+      },
+      "instruction": "Deliver package PKG-42-006 to (11, 5)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 14.0,
+          "delivery_distance": 14.0,
+          "estimated_time": 28.0,
+          "estimated_energy": 28.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        },
+        {
+          "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+          "strategy": "",
+          "pickup_distance": 2.0,
+          "delivery_distance": 14.0,
+          "estimated_time": 16.0,
+          "estimated_energy": 16.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "7ae4c332-16df-42c2-b600-e6371be6472b",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 75.32469999978275,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 19,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 16,
+      "energy_consumed": 16.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "bc739cbb-5e70-4535-ae73-9e56b205ff26",
+        "package_reference": "PKG-42-006",
+        "destination": {
+          "x": 11,
+          "y": 5
+        },
+        "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 243,
+      "package_id": "7405ae4e-6081-430a-8aeb-a976fa7274a8",
+      "package_reference": "PKG-42-008",
+      "package_weight": 2.5,
+      "pickup_location": {
+        "x": 3,
+        "y": 5
+      },
+      "authoritative_destination": {
+        "x": 8,
+        "y": 0
+      },
+      "instruction": "Deliver package PKG-42-008 to (8, 0)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 10.0,
+          "delivery_distance": 10.0,
+          "estimated_time": 20.0,
+          "estimated_energy": 20.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        },
+        {
+          "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+          "strategy": "",
+          "pickup_distance": 10.0,
+          "delivery_distance": 10.0,
+          "estimated_time": 20.0,
+          "estimated_energy": 20.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "5b9860fd-7191-4c2e-9cf0-9d5c5035ba58",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 78.79720000028101,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 23,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 20,
+      "energy_consumed": 20.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "7405ae4e-6081-430a-8aeb-a976fa7274a8",
+        "package_reference": "PKG-42-008",
+        "destination": {
+          "x": 8,
+          "y": 0
+        },
+        "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 268,
+      "package_id": "eb059bc6-e19b-4fce-b9d8-87fb3123ec96",
+      "package_reference": "PKG-42-009",
+      "package_weight": 1.0,
+      "pickup_location": {
+        "x": 11,
+        "y": 7
+      },
+      "authoritative_destination": {
+        "x": 8,
+        "y": 7
+      },
+      "instruction": "Deliver package PKG-42-009 to (8, 7)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 12.0,
+          "delivery_distance": 5.0,
+          "estimated_time": 17.0,
+          "estimated_energy": 17.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        },
+        {
+          "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+          "strategy": "",
+          "pickup_distance": 10.0,
+          "delivery_distance": 5.0,
+          "estimated_time": 15.0,
+          "estimated_energy": 15.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "121c1b94-4ebe-4b42-813f-e25e886d757b",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 111.90260000012131,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 300,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 7,
+      "energy_consumed": 7.0,
+      "charging_events": 0,
+      "final_mission_status": "ASSIGNED",
+      "delivered": false,
+      "extracted_intent": {
+        "package_id": "eb059bc6-e19b-4fce-b9d8-87fb3123ec96",
+        "package_reference": "PKG-42-009",
+        "destination": {
+          "x": 8,
+          "y": 7
+        },
+        "robot_id": "c1565f05-3f90-4aa1-b8d6-6fa631321c24",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 277,
+      "package_id": "78c24b7a-52cb-44b7-a60b-a1f69f262451",
+      "package_reference": "PKG-42-010",
+      "package_weight": 1.5,
+      "pickup_location": {
+        "x": 3,
+        "y": 1
+      },
+      "authoritative_destination": {
+        "x": 10,
+        "y": 7
+      },
+      "instruction": "Deliver package PKG-42-010 to (10, 7)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 14.0,
+          "delivery_distance": 13.0,
+          "estimated_time": 27.0,
+          "estimated_energy": 27.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "f8ec7413-de61-4ca3-b4c0-2053d7c690f8",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 65.40110000014465,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 30,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 27,
+      "energy_consumed": 27.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "78c24b7a-52cb-44b7-a60b-a1f69f262451",
+        "package_reference": "PKG-42-010",
+        "destination": {
+          "x": 10,
+          "y": 7
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 309,
+      "package_id": "9edfa737-f51d-47b9-bcc0-4c27f4523dc8",
+      "package_reference": "PKG-42-011",
+      "package_weight": 2.0,
+      "pickup_location": {
+        "x": 6,
+        "y": 5
+      },
+      "authoritative_destination": {
+        "x": 11,
+        "y": 2
+      },
+      "instruction": "Deliver package PKG-42-011 to (11, 2)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 6.0,
+          "delivery_distance": 8.0,
+          "estimated_time": 14.0,
+          "estimated_energy": 14.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "0c4bd354-d4ab-4677-9f0d-53f4794cc363",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 57.041799999751674,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 17,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 14,
+      "energy_consumed": 14.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "9edfa737-f51d-47b9-bcc0-4c27f4523dc8",
+        "package_reference": "PKG-42-011",
+        "destination": {
+          "x": 11,
+          "y": 2
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 328,
+      "package_id": "62156794-90e4-44fd-9ea3-155061e8bb4b",
+      "package_reference": "PKG-42-012",
+      "package_weight": 2.5,
+      "pickup_location": {
+        "x": 7,
+        "y": 1
+      },
+      "authoritative_destination": {
+        "x": 11,
+        "y": 4
+      },
+      "instruction": "Deliver package PKG-42-012 to (11, 4)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": null,
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": Infinity,
+          "delivery_distance": Infinity,
+          "estimated_time": Infinity,
+          "estimated_energy": Infinity,
+          "required_charge": false,
+          "feasible": false,
+          "rejection_reason": "No A* path to pickup or destination"
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": null,
+      "planning_status": "NO_FEASIBLE_ROBOT",
+      "validation_status": null,
+      "retrieval_status": null,
+      "planning_latency_ms": null,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": "No feasible available robot in the authoritative project state",
+      "ticks_executed": 0,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 0,
+      "energy_consumed": 0.0,
+      "charging_events": 0,
+      "final_mission_status": null,
+      "delivered": false
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 328,
+      "package_id": "56aa4379-9082-45d1-ad53-0032ec577ff1",
+      "package_reference": "PKG-42-013",
+      "package_weight": 1.0,
+      "pickup_location": {
+        "x": 0,
+        "y": 0
+      },
+      "authoritative_destination": {
+        "x": 2,
+        "y": 4
+      },
+      "instruction": "Deliver package PKG-42-013 to (2, 4)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 19.0,
+          "delivery_distance": 6.0,
+          "estimated_time": 25.0,
+          "estimated_energy": 25.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "107aa1ae-e727-435e-98eb-061a79d400a9",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 69.58009999971182,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 28,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 25,
+      "energy_consumed": 25.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "56aa4379-9082-45d1-ad53-0032ec577ff1",
+        "package_reference": "PKG-42-013",
+        "destination": {
+          "x": 2,
+          "y": 4
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 358,
+      "package_id": "75b39cc2-7999-4cce-b31c-a61e81037093",
+      "package_reference": "PKG-42-014",
+      "package_weight": 1.5,
+      "pickup_location": {
+        "x": 10,
+        "y": 3
+      },
+      "authoritative_destination": {
+        "x": 5,
+        "y": 3
+      },
+      "instruction": "Deliver package PKG-42-014 to (5, 3)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": null,
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": Infinity,
+          "delivery_distance": Infinity,
+          "estimated_time": Infinity,
+          "estimated_energy": Infinity,
+          "required_charge": false,
+          "feasible": false,
+          "rejection_reason": "No A* path to pickup or destination"
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": null,
+      "planning_status": "NO_FEASIBLE_ROBOT",
+      "validation_status": null,
+      "retrieval_status": null,
+      "planning_latency_ms": null,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": "No feasible available robot in the authoritative project state",
+      "ticks_executed": 0,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 0,
+      "energy_consumed": 0.0,
+      "charging_events": 0,
+      "final_mission_status": null,
+      "delivered": false
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 358,
+      "package_id": "096a4977-7ed4-4368-b69a-9c39d79f1e57",
+      "package_reference": "PKG-42-015",
+      "package_weight": 2.0,
+      "pickup_location": {
+        "x": 9,
+        "y": 1
+      },
+      "authoritative_destination": {
+        "x": 2,
+        "y": 3
+      },
+      "instruction": "Deliver package PKG-42-015 to (2, 3)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 12.0,
+          "delivery_distance": 13.0,
+          "estimated_time": 25.0,
+          "estimated_energy": 25.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "e32e74e6-9c9f-4b04-b8f1-2051053f3e9c",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 86.60820000022795,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 32,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 27,
+      "energy_consumed": 27.0,
+      "charging_events": 2,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "096a4977-7ed4-4368-b69a-9c39d79f1e57",
+        "package_reference": "PKG-42-015",
+        "destination": {
+          "x": 2,
+          "y": 3
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+      "warehouse_name": "w1",
+      "state_version_before": 392,
+      "package_id": "ee44fe8d-d86d-43da-978b-7231a947957b",
+      "package_reference": "PKG-42-016",
+      "package_weight": 2.5,
+      "pickup_location": {
+        "x": 11,
+        "y": 0
+      },
+      "authoritative_destination": {
+        "x": 7,
+        "y": 5
+      },
+      "instruction": "Deliver package PKG-42-016 to (7, 5)",
+      "allocation_strategy": "energy_aware",
+      "selected_robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+      "allocation_estimates": [
+        {
+          "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+          "strategy": "",
+          "pickup_distance": 16.0,
+          "delivery_distance": 9.0,
+          "estimated_time": 25.0,
+          "estimated_energy": 25.0,
+          "required_charge": false,
+          "feasible": true,
+          "rejection_reason": null
+        }
+      ],
+      "execution_mode": "live_project_test_mode",
+      "mission_id": "76dcf669-4cd1-4dcf-973a-9135f8f38d93",
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "retrieval_status": "MATCHED",
+      "planning_latency_ms": 82.57469999989553,
+      "api_request_sent": false,
+      "raw_model_output": null,
+      "usage": null,
+      "error": null,
+      "ticks_executed": 28,
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "collision_count": 0,
+      "movement_count": 25,
+      "energy_consumed": 25.0,
+      "charging_events": 0,
+      "final_mission_status": "DELIVERED",
+      "delivered": true,
+      "extracted_intent": {
+        "package_id": "ee44fe8d-d86d-43da-978b-7231a947957b",
+        "package_reference": "PKG-42-016",
+        "destination": {
+          "x": 7,
+          "y": 5
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "validation_violations": []
+    }
+  ]
+}

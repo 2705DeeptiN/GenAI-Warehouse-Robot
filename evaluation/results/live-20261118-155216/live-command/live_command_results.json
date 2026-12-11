@@ -1,0 +1,457 @@
+{
+  "experiment": "live_project_command_grounding",
+  "timestamp_utc": "2026-11-18T10:22:31.743777+00:00",
+  "execution_mode": "live_project_test_mode",
+  "source_database": "D:\\AISHWARYA_PJ -1MS23CS017\\sem07\\gen ai\\genai_proj_final\\gen-ai-robot-project-20261103-231219\\genai_robot_project_final_v11\\warehouse.db",
+  "snapshot_database": "D:\\AISHWARYA_PJ -1MS23CS017\\sem07\\gen ai\\genai_proj_final\\gen-ai-robot-project-20261103-231219\\genai_robot_project_final_v11\\evaluation\\results\\live-20261118-155216\\live-project\\project_database_snapshot.sqlite3",
+  "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+  "warehouse_name": "w1",
+  "source_state": {
+    "warehouse_count": 1,
+    "warehouse_state_version": 119,
+    "width": 12,
+    "height": 8,
+    "robot_count": 3,
+    "package_count": 16,
+    "ready_package_count": 11,
+    "charging_station_count": 3,
+    "blocked_cell_count": 20,
+    "restricted_cell_count": 1,
+    "policy_count_before_default_bootstrap": 6,
+    "policy_count_after_default_bootstrap": 6
+  },
+  "metrics": {
+    "sample_count": 11,
+    "label_source": "authoritative package reference, destination, and assignment from project snapshot",
+    "schema_validity_rate": 0.9090909090909091,
+    "package_reference_grounding_rate": 0.9090909090909091,
+    "destination_grounding_rate": 0.9090909090909091,
+    "robot_grounding_rate": 1.0,
+    "plan_ready_rate": 0.9090909090909091,
+    "constraint_valid_rate": 0.9090909090909091,
+    "delivery_success_rate": {
+      "sample_count": 11,
+      "success_count": 10,
+      "failure_count": 1,
+      "success_rate": 0.9090909090909091,
+      "success_rate_ci_95_low": 0.6226353745137962,
+      "success_rate_ci_95_high": 0.9837682477371741
+    },
+    "execution_failure_count": 1
+  },
+  "records": [
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-004",
+      "instruction": "Deliver package PKG-42-004 to (1, 3)",
+      "expected": {
+        "package_reference": "PKG-42-004",
+        "destination": {
+          "x": 1,
+          "y": 3
+        },
+        "robot_id": "836fa675-7985-4fa5-b07b-00d6c686a4e9"
+      },
+      "actual": {
+        "package_id": "56b9d899-c7f6-47ee-a27b-0c077736ef68",
+        "package_reference": "PKG-42-004",
+        "destination": {
+          "x": 1,
+          "y": 3
+        },
+        "robot_id": "836fa675-7985-4fa5-b07b-00d6c686a4e9",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-005",
+      "instruction": "Deliver package PKG-42-005 to (6, 6)",
+      "expected": {
+        "package_reference": "PKG-42-005",
+        "destination": {
+          "x": 6,
+          "y": 6
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974"
+      },
+      "actual": {
+        "package_id": "8471ea29-f42b-472b-92d0-ee84bf4de97f",
+        "package_reference": "PKG-42-005",
+        "destination": {
+          "x": 6,
+          "y": 6
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-007",
+      "instruction": "Deliver package PKG-42-007 to (3, 3)",
+      "expected": {
+        "package_reference": "PKG-42-007",
+        "destination": {
+          "x": 3,
+          "y": 3
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974"
+      },
+      "actual": {
+        "package_id": "d1a139cf-ab33-42ad-950d-61944097fc8e",
+        "package_reference": "PKG-42-007",
+        "destination": {
+          "x": 3,
+          "y": 3
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-008",
+      "instruction": "Deliver package PKG-42-008 to (8, 0)",
+      "expected": {
+        "package_reference": "PKG-42-008",
+        "destination": {
+          "x": 8,
+          "y": 0
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974"
+      },
+      "actual": {
+        "package_id": "7405ae4e-6081-430a-8aeb-a976fa7274a8",
+        "package_reference": "PKG-42-008",
+        "destination": {
+          "x": 8,
+          "y": 0
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-009",
+      "instruction": "Deliver package PKG-42-009 to (8, 7)",
+      "expected": {
+        "package_reference": "PKG-42-009",
+        "destination": {
+          "x": 8,
+          "y": 7
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974"
+      },
+      "actual": {
+        "package_id": "eb059bc6-e19b-4fce-b9d8-87fb3123ec96",
+        "package_reference": "PKG-42-009",
+        "destination": {
+          "x": 8,
+          "y": 7
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-010",
+      "instruction": "Deliver package PKG-42-010 to (10, 7)",
+      "expected": {
+        "package_reference": "PKG-42-010",
+        "destination": {
+          "x": 10,
+          "y": 7
+        },
+        "robot_id": "836fa675-7985-4fa5-b07b-00d6c686a4e9"
+      },
+      "actual": {
+        "package_id": "78c24b7a-52cb-44b7-a60b-a1f69f262451",
+        "package_reference": "PKG-42-010",
+        "destination": {
+          "x": 10,
+          "y": 7
+        },
+        "robot_id": "836fa675-7985-4fa5-b07b-00d6c686a4e9",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-011",
+      "instruction": "Deliver package PKG-42-011 to (11, 2)",
+      "expected": {
+        "package_reference": "PKG-42-011",
+        "destination": {
+          "x": 11,
+          "y": 2
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974"
+      },
+      "actual": {
+        "package_id": "9edfa737-f51d-47b9-bcc0-4c27f4523dc8",
+        "package_reference": "PKG-42-011",
+        "destination": {
+          "x": 11,
+          "y": 2
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-012",
+      "instruction": "Deliver package PKG-42-012 to (11, 4)",
+      "expected": {
+        "package_reference": "PKG-42-012",
+        "destination": {
+          "x": 11,
+          "y": 4
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974"
+      },
+      "actual": {
+        "package_id": "62156794-90e4-44fd-9ea3-155061e8bb4b",
+        "package_reference": "PKG-42-012",
+        "destination": {
+          "x": 11,
+          "y": 4
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-013",
+      "instruction": "Deliver package PKG-42-013 to (2, 4)",
+      "expected": {
+        "package_reference": "PKG-42-013",
+        "destination": {
+          "x": 2,
+          "y": 4
+        },
+        "robot_id": null
+      },
+      "actual": {},
+      "package_reference_match": false,
+      "destination_match": false,
+      "robot_match": true,
+      "schema_valid": false,
+      "planning_status": "NO_FEASIBLE_ROBOT",
+      "validation_status": null,
+      "delivered": false,
+      "error": "No feasible available robot in the authoritative project state",
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-015",
+      "instruction": "Deliver package PKG-42-015 to (2, 3)",
+      "expected": {
+        "package_reference": "PKG-42-015",
+        "destination": {
+          "x": 2,
+          "y": 3
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974"
+      },
+      "actual": {
+        "package_id": "096a4977-7ed4-4368-b69a-9c39d79f1e57",
+        "package_reference": "PKG-42-015",
+        "destination": {
+          "x": 2,
+          "y": 3
+        },
+        "robot_id": "24ba9883-f82b-455d-ba2d-4a92d8d65974",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    },
+    {
+      "input_source": "project_database_snapshot",
+      "package_reference": "PKG-42-016",
+      "instruction": "Deliver package PKG-42-016 to (7, 5)",
+      "expected": {
+        "package_reference": "PKG-42-016",
+        "destination": {
+          "x": 7,
+          "y": 5
+        },
+        "robot_id": "836fa675-7985-4fa5-b07b-00d6c686a4e9"
+      },
+      "actual": {
+        "package_id": "ee44fe8d-d86d-43da-978b-7231a947957b",
+        "package_reference": "PKG-42-016",
+        "destination": {
+          "x": 7,
+          "y": 5
+        },
+        "robot_id": "836fa675-7985-4fa5-b07b-00d6c686a4e9",
+        "priority": null,
+        "sender_reference": null,
+        "constraints": [
+          "Do not execute the generated plan.",
+          "Route feasibility remains unverified."
+        ],
+        "clarification_questions": [],
+        "contradictions": []
+      },
+      "package_reference_match": true,
+      "destination_match": true,
+      "robot_match": true,
+      "schema_valid": true,
+      "planning_status": "READY",
+      "validation_status": "VALID",
+      "delivered": true,
+      "error": null,
+      "execution_mode": "live_project_test_mode"
+    }
+  ]
+}

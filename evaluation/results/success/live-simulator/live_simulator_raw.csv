@@ -1,0 +1,15 @@
+﻿input_source,package_reference,robot_id,planning_status,validation_status,final_mission_status,delivered,ticks,energy_consumed,waiting_steps,reservation_conflict_ticks,collision_count,deadlock_detections,deadlock_resolutions,charging_events,error,execution_mode
+project_database_snapshot,PKG-42-002,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,11,8.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-004,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,22,19.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-005,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,21,18.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-006,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,25,22.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-007,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,15,12.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-008,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,21,16.0,0,0,0,0,0,2,,live_project_test_mode
+project_database_snapshot,PKG-42-009,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,18,15.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-010,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,27,24.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-011,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,17,14.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-012,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,15,12.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-013,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,32,27.0,0,0,0,0,0,2,,live_project_test_mode
+project_database_snapshot,PKG-42-014,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,27,24.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-015,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,30,27.0,0,0,0,0,0,0,,live_project_test_mode
+project_database_snapshot,PKG-42-016,c1565f05-3f90-4aa1-b8d6-6fa631321c24,READY,VALID,DELIVERED,True,28,25.0,0,0,0,0,0,0,,live_project_test_mode

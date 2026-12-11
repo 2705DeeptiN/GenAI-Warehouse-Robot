@@ -1,0 +1,9 @@
+[
+  {"query_id":"policy-safety","query":"Can a robot enter a blocked or restricted emergency cell?","expected_policy_keys":["safety-restricted-cells"]},
+  {"query_id":"policy-battery","query":"What battery reserve or charging rule applies to delivery?","expected_policy_keys":["battery-minimum-operation"]},
+  {"query_id":"policy-urgent","query":"How should an urgent critical delivery be prioritized?","expected_policy_keys":["priority-urgent-deliveries"]},
+  {"query_id":"policy-capability","query":"Which robot can carry a heavy package and what capacity is allowed?","expected_policy_keys":["robot-capabilities"]},
+  {"query_id":"policy-charging","query":"May the robot use a disabled charger with no open slots?","expected_policy_keys":["approved-charging-stations"]},
+  {"query_id":"policy-execution","query":"Can the language model execute movement commands directly?","expected_policy_keys":["operational-restrictions"]},
+  {"query_id":"no-relevant-result","query":"What is the orbital color of a moon outside the warehouse?","expected_policy_keys":[]}
+]

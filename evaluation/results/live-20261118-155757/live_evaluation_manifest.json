@@ -1,0 +1,301 @@
+{
+  "experiment": "live_project_evaluation_bundle",
+  "timestamp_utc": "2026-11-18T10:28:34.176174+00:00",
+  "execution_mode": "live_project_test_mode",
+  "source_database": "D:\\AISHWARYA_PJ -1MS23CS017\\sem07\\gen ai\\genai_proj_final\\gen-ai-robot-project-20261103-231219\\genai_robot_project_final_v11\\warehouse.db",
+  "snapshot_database": "D:\\AISHWARYA_PJ -1MS23CS017\\sem07\\gen ai\\genai_proj_final\\gen-ai-robot-project-20261103-231219\\genai_robot_project_final_v11\\evaluation\\results\\live-20261118-155757\\live-project\\project_database_snapshot.sqlite3",
+  "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+  "warehouse_name": "w1",
+  "source_state": {
+    "warehouse_count": 1,
+    "warehouse_state_version": 155,
+    "width": 12,
+    "height": 8,
+    "robot_count": 3,
+    "package_count": 16,
+    "ready_package_count": 14,
+    "charging_station_count": 3,
+    "blocked_cell_count": 17,
+    "restricted_cell_count": 0,
+    "policy_count_before_default_bootstrap": 6,
+    "policy_count_after_default_bootstrap": 6
+  },
+  "tracks": {
+    "live_project": "live-project/live_project_results.json",
+    "live_command": "live-command/live_command_results.json",
+    "live_rag": "live-rag/live_rag_results.json",
+    "live_simulator": "live-simulator/live_simulator_results.json"
+  },
+  "limitations": [
+    "Live command grounding uses authoritative package labels from the project state and is not a 130-case natural-language benchmark.",
+    "Live RAG uses live warehouse policies with the independently authored policy-query labels; it is not a set of UI-generated query labels.",
+    "Live simulator metrics are the actual time-reservation missions from the live project packages; generated multi-scenario ablations remain under the fixed simulator study."
+  ],
+  "metrics": {
+    "live_project": {
+      "sample_count": 14,
+      "plan_ready_rate": 0.8571428571428571,
+      "constraint_valid_rate": 0.8571428571428571,
+      "mission_delivery_success_rate": {
+        "sample_count": 14,
+        "success_count": 11,
+        "failure_count": 3,
+        "success_rate": 0.7857142857142857,
+        "success_rate_ci_95_low": 0.5241027622679172,
+        "success_rate_ci_95_high": 0.9242875166308363
+      },
+      "planning_failure_count": 2,
+      "execution_failure_count": 2,
+      "api_request_count": 0,
+      "api_failure_count": 0,
+      "planning_latency_ms": {
+        "sample_count": 12,
+        "mean": 87.53350833334632,
+        "standard_deviation": 49.93892424006158,
+        "ci_95_low": 59.27790200736723,
+        "ci_95_high": 115.7891146593254
+      },
+      "ticks": {
+        "sample_count": 14,
+        "mean": 38.285714285714285,
+        "standard_deviation": 75.97512606254615,
+        "ci_95_low": -1.512490544306722,
+        "ci_95_high": 78.08391911573528
+      },
+      "energy_consumed": {
+        "sample_count": 14,
+        "mean": 14.857142857142858,
+        "standard_deviation": 9.1555543701174,
+        "ci_95_low": 10.061170187688429,
+        "ci_95_high": 19.653115526597286
+      },
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "collision_count": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0
+    },
+    "live_command": {
+      "sample_count": 14,
+      "label_source": "authoritative package reference, destination, and assignment from project snapshot",
+      "schema_validity_rate": 0.8571428571428571,
+      "package_reference_grounding_rate": 0.8571428571428571,
+      "destination_grounding_rate": 0.8571428571428571,
+      "robot_grounding_rate": 1.0,
+      "plan_ready_rate": 0.8571428571428571,
+      "constraint_valid_rate": 0.8571428571428571,
+      "delivery_success_rate": {
+        "sample_count": 14,
+        "success_count": 11,
+        "failure_count": 3,
+        "success_rate": 0.7857142857142857,
+        "success_rate_ci_95_low": 0.5241027622679172,
+        "success_rate_ci_95_high": 0.9242875166308363
+      },
+      "execution_failure_count": 2
+    },
+    "live_rag": [
+      {
+        "top_k": 0,
+        "similarity_threshold": null,
+        "query_count": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mean_reciprocal_rank": 0.0,
+        "no_relevant_result_correct_count": 1,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 0.0,
+          "standard_deviation": 0.0,
+          "ci_95_low": 0.0,
+          "ci_95_high": 0.0
+        }
+      },
+      {
+        "top_k": 1,
+        "similarity_threshold": 0.0,
+        "query_count": 7,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "mean_reciprocal_rank": 0.5,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 4.978942857113517,
+          "standard_deviation": 5.716572423593665,
+          "ci_95_low": 0.7440467414483027,
+          "ci_95_high": 9.213838972778731
+        }
+      },
+      {
+        "top_k": 1,
+        "similarity_threshold": 0.12,
+        "query_count": 7,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "mean_reciprocal_rank": 0.5,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.0346285714456047,
+          "standard_deviation": 1.0695696045912586,
+          "ci_95_low": 2.2422803200314005,
+          "ci_95_high": 3.826976822859809
+        }
+      },
+      {
+        "top_k": 1,
+        "similarity_threshold": 0.25,
+        "query_count": 7,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333,
+        "mean_reciprocal_rank": 0.3333333333333333,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.0225285714290555,
+          "standard_deviation": 1.0298339393433347,
+          "ci_95_low": 2.2596169127740526,
+          "ci_95_high": 3.7854402300840584
+        }
+      },
+      {
+        "top_k": 3,
+        "similarity_threshold": 0.0,
+        "query_count": 7,
+        "precision": 0.27777777777777773,
+        "recall": 0.8333333333333334,
+        "f1": 0.4166666666666666,
+        "mean_reciprocal_rank": 0.638888888888889,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.1563999999499566,
+          "standard_deviation": 0.9264319529549163,
+          "ci_95_low": 2.470089604790029,
+          "ci_95_high": 3.842710395109884
+        }
+      },
+      {
+        "top_k": 3,
+        "similarity_threshold": 0.12,
+        "query_count": 7,
+        "precision": 0.38888888888888884,
+        "recall": 0.8333333333333334,
+        "f1": 0.5303030303030303,
+        "mean_reciprocal_rank": 0.638888888888889,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.2968428572530684,
+          "standard_deviation": 1.0941912718160351,
+          "ci_95_low": 2.4862546195035105,
+          "ci_95_high": 4.107431095002626
+        }
+      },
+      {
+        "top_k": 3,
+        "similarity_threshold": 0.25,
+        "query_count": 7,
+        "precision": 0.3055555555555555,
+        "recall": 0.5,
+        "f1": 0.37931034482758613,
+        "mean_reciprocal_rank": 0.4166666666666667,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.297214285664398,
+          "standard_deviation": 1.0740294647423314,
+          "ci_95_low": 2.5015621236144714,
+          "ci_95_high": 4.092866447714324
+        }
+      },
+      {
+        "top_k": 5,
+        "similarity_threshold": 0.0,
+        "query_count": 7,
+        "precision": 0.20000000000000004,
+        "recall": 1.0,
+        "f1": 0.3333333333333334,
+        "mean_reciprocal_rank": 0.6805555555555555,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.358828571500843,
+          "standard_deviation": 1.1093011309297984,
+          "ci_95_low": 2.537046793474418,
+          "ci_95_high": 4.180610349527268
+        }
+      },
+      {
+        "top_k": 5,
+        "similarity_threshold": 0.12,
+        "query_count": 7,
+        "precision": 0.33055555555555555,
+        "recall": 0.8333333333333334,
+        "f1": 0.47334924423229907,
+        "mean_reciprocal_rank": 0.638888888888889,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.3069428571772215,
+          "standard_deviation": 1.1206844841623829,
+          "ci_95_low": 2.4767281730637585,
+          "ci_95_high": 4.1371575412906845
+        }
+      },
+      {
+        "top_k": 5,
+        "similarity_threshold": 0.25,
+        "query_count": 7,
+        "precision": 0.2916666666666667,
+        "recall": 0.5,
+        "f1": 0.3684210526315789,
+        "mean_reciprocal_rank": 0.4166666666666667,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.306442857137881,
+          "standard_deviation": 1.0906417068862937,
+          "ci_95_low": 2.498484173886964,
+          "ci_95_high": 4.114401540388799
+        }
+      }
+    ],
+    "live_simulator": {
+      "sample_count": 14,
+      "delivery_success": {
+        "sample_count": 14,
+        "success_count": 11,
+        "failure_count": 3,
+        "success_rate": 0.7857142857142857,
+        "success_rate_ci_95_low": 0.5241027622679172,
+        "success_rate_ci_95_high": 0.9242875166308363
+      },
+      "ticks": {
+        "sample_count": 14,
+        "mean": 38.285714285714285,
+        "standard_deviation": 75.97512606254615,
+        "ci_95_low": -1.512490544306722,
+        "ci_95_high": 78.08391911573528
+      },
+      "energy_consumed": {
+        "sample_count": 14,
+        "mean": 14.857142857142858,
+        "standard_deviation": 9.1555543701174,
+        "ci_95_low": 10.061170187688429,
+        "ci_95_high": 19.653115526597286
+      },
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "collision_count": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "charging_events": 2
+    }
+  }
+}

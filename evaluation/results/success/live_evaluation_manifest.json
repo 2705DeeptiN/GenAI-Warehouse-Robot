@@ -1,0 +1,301 @@
+{
+  "experiment": "live_project_evaluation_bundle",
+  "timestamp_utc": "2026-11-04T05:58:07.528761+00:00",
+  "execution_mode": "live_project_test_mode",
+  "source_database": "C:\\Users\\LENOVO\\Desktop\\gen-ai-robot-project-20261103-231219\\genai_robot_project_final_v11\\warehouse.db",
+  "snapshot_database": "C:\\Users\\LENOVO\\Desktop\\gen-ai-robot-project-20261103-231219\\genai_robot_project_final_v11\\evaluation\\results\\live-20261104-112744\\live-project\\project_database_snapshot.sqlite3",
+  "warehouse_id": "1643b6ff-ddd8-41f9-99aa-57660d57064b",
+  "warehouse_name": "w1",
+  "source_state": {
+    "warehouse_count": 1,
+    "warehouse_state_version": 20,
+    "width": 12,
+    "height": 8,
+    "robot_count": 3,
+    "package_count": 16,
+    "ready_package_count": 14,
+    "charging_station_count": 3,
+    "blocked_cell_count": 18,
+    "restricted_cell_count": 0,
+    "policy_count_before_default_bootstrap": 6,
+    "policy_count_after_default_bootstrap": 6
+  },
+  "tracks": {
+    "live_project": "live-project/live_project_results.json",
+    "live_command": "live-command/live_command_results.json",
+    "live_rag": "live-rag/live_rag_results.json",
+    "live_simulator": "live-simulator/live_simulator_results.json"
+  },
+  "limitations": [
+    "Live command grounding uses authoritative package labels from the project state and is not a 130-case natural-language benchmark.",
+    "Live RAG uses live warehouse policies with the independently authored policy-query labels; it is not a set of UI-generated query labels.",
+    "Live simulator metrics are the actual time-reservation missions from the live project packages; generated multi-scenario ablations remain under the fixed simulator study."
+  ],
+  "metrics": {
+    "live_project": {
+      "sample_count": 14,
+      "plan_ready_rate": 1.0,
+      "constraint_valid_rate": 1.0,
+      "mission_delivery_success_rate": {
+        "sample_count": 14,
+        "success_count": 14,
+        "failure_count": 0,
+        "success_rate": 1.0,
+        "success_rate_ci_95_low": 0.7846829880728186,
+        "success_rate_ci_95_high": 1.0
+      },
+      "planning_failure_count": 0,
+      "execution_failure_count": 0,
+      "api_request_count": 0,
+      "api_failure_count": 0,
+      "planning_latency_ms": {
+        "sample_count": 14,
+        "mean": 95.68078576454094,
+        "standard_deviation": 74.09880198523568,
+        "ci_95_low": 56.86545959265901,
+        "ci_95_high": 134.4961119364229
+      },
+      "ticks": {
+        "sample_count": 14,
+        "mean": 22.071428571428573,
+        "standard_deviation": 6.330199726029864,
+        "ci_95_low": 18.75546717237701,
+        "ci_95_high": 25.387389970480136
+      },
+      "energy_consumed": {
+        "sample_count": 14,
+        "mean": 18.785714285714285,
+        "standard_deviation": 6.154155212019467,
+        "ci_95_low": 15.561970642537446,
+        "ci_95_high": 22.009457928891123
+      },
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "collision_count": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0
+    },
+    "live_command": {
+      "sample_count": 14,
+      "label_source": "authoritative package reference, destination, and assignment from project snapshot",
+      "schema_validity_rate": 1.0,
+      "package_reference_grounding_rate": 1.0,
+      "destination_grounding_rate": 1.0,
+      "robot_grounding_rate": 1.0,
+      "plan_ready_rate": 1.0,
+      "constraint_valid_rate": 1.0,
+      "delivery_success_rate": {
+        "sample_count": 14,
+        "success_count": 14,
+        "failure_count": 0,
+        "success_rate": 1.0,
+        "success_rate_ci_95_low": 0.7846829880728186,
+        "success_rate_ci_95_high": 1.0
+      },
+      "execution_failure_count": 0
+    },
+    "live_rag": [
+      {
+        "top_k": 0,
+        "similarity_threshold": null,
+        "query_count": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mean_reciprocal_rank": 0.0,
+        "no_relevant_result_correct_count": 1,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 0.0,
+          "standard_deviation": 0.0,
+          "ci_95_low": 0.0,
+          "ci_95_high": 0.0
+        }
+      },
+      {
+        "top_k": 1,
+        "similarity_threshold": 0.0,
+        "query_count": 7,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "mean_reciprocal_rank": 0.5,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.840814311323421,
+          "standard_deviation": 1.992290558085675,
+          "ci_95_low": 2.364904811621923,
+          "ci_95_high": 5.31672381102492
+        }
+      },
+      {
+        "top_k": 1,
+        "similarity_threshold": 0.12,
+        "query_count": 7,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "mean_reciprocal_rank": 0.5,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.55855721448149,
+          "standard_deviation": 1.5871349698769623,
+          "ci_95_low": 2.382791174812729,
+          "ci_95_high": 4.734323254150251
+        }
+      },
+      {
+        "top_k": 1,
+        "similarity_threshold": 0.25,
+        "query_count": 7,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333,
+        "mean_reciprocal_rank": 0.3333333333333333,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.4362858028284142,
+          "standard_deviation": 1.2734313270586004,
+          "ci_95_low": 2.4929146739559305,
+          "ci_95_high": 4.3796569317008975
+        }
+      },
+      {
+        "top_k": 3,
+        "similarity_threshold": 0.0,
+        "query_count": 7,
+        "precision": 0.27777777777777773,
+        "recall": 0.8333333333333334,
+        "f1": 0.4166666666666666,
+        "mean_reciprocal_rank": 0.638888888888889,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.3808428727622544,
+          "standard_deviation": 1.2473226843900422,
+          "ci_95_low": 2.456813297049498,
+          "ci_95_high": 4.3048724484750105
+        }
+      },
+      {
+        "top_k": 3,
+        "similarity_threshold": 0.12,
+        "query_count": 7,
+        "precision": 0.38888888888888884,
+        "recall": 0.8333333333333334,
+        "f1": 0.5303030303030303,
+        "mean_reciprocal_rank": 0.638888888888889,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.4511142875999212,
+          "standard_deviation": 1.1549115888966521,
+          "ci_95_low": 2.5955438094635594,
+          "ci_95_high": 4.306684765736283
+        }
+      },
+      {
+        "top_k": 3,
+        "similarity_threshold": 0.25,
+        "query_count": 7,
+        "precision": 0.3055555555555555,
+        "recall": 0.5,
+        "f1": 0.37931034482758613,
+        "mean_reciprocal_rank": 0.4166666666666667,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.5707857127168348,
+          "standard_deviation": 1.3198500084900502,
+          "ci_95_low": 2.5930271434129097,
+          "ci_95_high": 4.54854428202076
+        }
+      },
+      {
+        "top_k": 5,
+        "similarity_threshold": 0.0,
+        "query_count": 7,
+        "precision": 0.20000000000000004,
+        "recall": 1.0,
+        "f1": 0.3333333333333334,
+        "mean_reciprocal_rank": 0.6805555555555555,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.389585729954498,
+          "standard_deviation": 1.2620198830263107,
+          "ci_95_low": 2.454668317124694,
+          "ci_95_high": 4.324503142784302
+        }
+      },
+      {
+        "top_k": 5,
+        "similarity_threshold": 0.12,
+        "query_count": 7,
+        "precision": 0.33055555555555555,
+        "recall": 0.8333333333333334,
+        "f1": 0.47334924423229907,
+        "mean_reciprocal_rank": 0.638888888888889,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.3961142679410323,
+          "standard_deviation": 1.2205934818373272,
+          "ci_95_low": 2.491885962583592,
+          "ci_95_high": 4.300342573298472
+        }
+      },
+      {
+        "top_k": 5,
+        "similarity_threshold": 0.25,
+        "query_count": 7,
+        "precision": 0.2916666666666667,
+        "recall": 0.5,
+        "f1": 0.3684210526315789,
+        "mean_reciprocal_rank": 0.4166666666666667,
+        "no_relevant_result_correct_count": 0,
+        "retrieval_latency_ms": {
+          "sample_count": 7,
+          "mean": 3.4348142133759603,
+          "standard_deviation": 1.2502727954690538,
+          "ci_95_low": 2.5085991647917814,
+          "ci_95_high": 4.361029261960139
+        }
+      }
+    ],
+    "live_simulator": {
+      "sample_count": 14,
+      "delivery_success": {
+        "sample_count": 14,
+        "success_count": 14,
+        "failure_count": 0,
+        "success_rate": 1.0,
+        "success_rate_ci_95_low": 0.7846829880728186,
+        "success_rate_ci_95_high": 1.0
+      },
+      "ticks": {
+        "sample_count": 14,
+        "mean": 22.071428571428573,
+        "standard_deviation": 6.330199726029864,
+        "ci_95_low": 18.75546717237701,
+        "ci_95_high": 25.387389970480136
+      },
+      "energy_consumed": {
+        "sample_count": 14,
+        "mean": 18.785714285714285,
+        "standard_deviation": 6.154155212019467,
+        "ci_95_low": 15.561970642537446,
+        "ci_95_high": 22.009457928891123
+      },
+      "waiting_steps": 0,
+      "reservation_conflict_ticks": 0,
+      "collision_count": 0,
+      "deadlock_detections": 0,
+      "deadlock_resolutions": 0,
+      "charging_events": 4
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "seeds": [2001, 2002],
+"grid_dimensions": [[12, 12]],
+"shelf_ratios": [0.20],
+"robot_counts": [3],
+"package_counts": [4],
+"battery_profiles": [[30, 50, 80]],
+  "charging_station_counts": [1, 2],
+  "charging_station_availability": ["all_available", "disable_one"],
+  
+  "dynamic_obstacle": [false, true],
+  "impossible_mission": [false, true],
+  "max_ticks": 300
+}
